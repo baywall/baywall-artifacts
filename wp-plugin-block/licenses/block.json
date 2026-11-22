@@ -1,20 +1,20 @@
 {
-  "@babel/runtime@7.29.13": {
+  "@babel/runtime@7.29.15": {
     "licenses": "MIT",
-    "licenseFile": "npm/@babel/runtime@7.29.13/LICENSE"
+    "licenseFile": "npm/@babel/runtime@7.29.15/LICENSE"
   },
   "@graphql-typed-document-node/core@3.2.0": {
     "licenses": "MIT",
     "repository": "https://github.com/dotansimha/graphql-typed-document-node#readme",
     "licenseFile": "npm/@graphql-typed-document-node/core@3.2.0/LICENSE"
   },
-  "@tanstack/query-core@5.107.1": {
+  "@tanstack/query-core@5.108.2": {
     "licenses": "MIT",
-    "licenseFile": "npm/@tanstack/query-core@5.107.1/LICENSE"
+    "licenseFile": "npm/@tanstack/query-core@5.108.2/LICENSE"
   },
-  "@tanstack/react-query@5.107.1": {
+  "@tanstack/react-query@5.108.2": {
     "licenses": "MIT",
-    "licenseFile": "npm/@tanstack/react-query@5.107.1/LICENSE"
+    "licenseFile": "npm/@tanstack/react-query@5.108.2/LICENSE"
   },
   "assert@2.1.0": {
     "licenses": "MIT",
@@ -141,10 +141,10 @@
     "repository": "https://github.com/ljharb/gopd#readme",
     "licenseFile": "npm/gopd@1.2.0/LICENSE"
   },
-  "graphql@16.15.0": {
+  "graphql@17.1.0": {
     "licenses": "MIT",
     "repository": "https://github.com/graphql/graphql-js",
-    "licenseFile": "npm/graphql@16.15.0/LICENSE"
+    "licenseFile": "npm/graphql@17.1.0/LICENSE"
   },
   "has-property-descriptors@1.0.2": {
     "licenses": "MIT",
@@ -176,14 +176,14 @@
     "repository": "https://github.com/i18next/html-parse-stringify",
     "licenseFile": "npm/html-parse-stringify@4.0.1/LICENSE"
   },
-  "i18next@27.0.1": {
+  "i18next@27.2.2": {
     "licenses": "MIT",
-    "licenseFile": "npm/i18next@27.0.1/LICENSE"
+    "licenseFile": "npm/i18next@27.2.2/LICENSE"
   },
-  "i18next-browser-languagedetector@8.3.0": {
+  "i18next-browser-languagedetector@8.3.1": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/i18next-browser-languageDetector",
-    "licenseFile": "npm/i18next-browser-languagedetector@8.3.0/LICENSE"
+    "licenseFile": "npm/i18next-browser-languagedetector@8.3.1/LICENSE"
   },
   "is-arguments@1.2.0": {
     "licenses": "MIT",
@@ -220,10 +220,10 @@
     "repository": "https://github.com/inspect-js/is-typed-array#readme",
     "licenseFile": "npm/is-typed-array@1.1.15/LICENSE"
   },
-  "jotai@3.0.1": {
+  "jotai@3.0.2": {
     "licenses": "MIT",
     "repository": "https://github.com/pmndrs/jotai",
-    "licenseFile": "npm/jotai@3.0.1/LICENSE"
+    "licenseFile": "npm/jotai@3.0.2/LICENSE"
   },
   "js-tokens@4.0.0": {
     "licenses": "MIT",
@@ -293,10 +293,10 @@
     "licenses": "MIT",
     "licenseFile": "npm/react-dom@18.3.1/LICENSE"
   },
-  "react-i18next@18.0.0": {
+  "react-i18next@18.0.3": {
     "licenses": "MIT",
     "repository": "https://github.com/i18next/react-i18next",
-    "licenseFile": "npm/react-i18next@18.0.0/LICENSE"
+    "licenseFile": "npm/react-i18next@18.0.3/LICENSE"
   },
   "safe-regex-test@1.1.0": {
     "licenses": "MIT",
@@ -342,25 +342,25 @@
     "repository": "https://github.com/inspect-js/which-typed-array#readme",
     "licenseFile": "npm/which-typed-array@1.1.24/LICENSE"
   },
-  "@wordpress/element@10.1.0": {
+  "@wordpress/element@10.2.0": {
     "licenses": "GPL-2.0-or-later",
     "repository": "https://github.com/WordPress/gutenberg/tree/HEAD/packages/element/README.md",
-    "licenseFile": "npm/@wordpress/element@10.1.0/LICENSE"
+    "licenseFile": "npm/@wordpress/element@10.2.0/LICENSE"
   },
-  "@wordpress/escape-html@4.1.0": {
+  "@wordpress/escape-html@4.2.0": {
     "licenses": "GPL-2.0-or-later",
     "repository": "https://github.com/WordPress/gutenberg/tree/HEAD/packages/escape-html/README.md",
-    "licenseFile": "npm/@wordpress/escape-html@4.1.0/LICENSE"
+    "licenseFile": "npm/@wordpress/escape-html@4.2.0/LICENSE"
   },
-  "@wordpress/icons@20.0.0": {
+  "@wordpress/icons@21.0.0": {
     "licenses": "GPL-2.0-or-later",
     "repository": "https://github.com/WordPress/gutenberg/tree/HEAD/packages/icons/README.md",
-    "licenseFile": "npm/@wordpress/icons@20.0.0/LICENSE"
+    "licenseFile": "npm/@wordpress/icons@21.0.0/LICENSE"
   },
-  "@wordpress/primitives@5.1.0": {
+  "@wordpress/primitives@5.2.0": {
     "licenses": "GPL-2.0-or-later",
     "repository": "https://github.com/WordPress/gutenberg/tree/HEAD/packages/primitives/README.md",
-    "licenseFile": "npm/@wordpress/primitives@5.1.0/LICENSE"
+    "licenseFile": "npm/@wordpress/primitives@5.2.0/LICENSE"
   },
   "inherits@2.0.4": {
     "licenses": "ISC",

@@ -4,5 +4,5 @@
 		'react-jsx-runtime',
 		'wp-primitives'
 	),
-	'version' => '689ef373c86d32a84929'
+	'version' => '942bcb62edeef7cf1d45'
 );
